@@ -19,6 +19,8 @@
 version: 2
 updates:
   - package-ecosystem: cargo
+    assignees:
+      - DrJesseGlass
     directory: /
     schedule:
       interval: weekly
@@ -59,6 +61,8 @@ updates:
   # crates.io token; Dependabot moves the SHA and the comment together.
   # Read what changed in the action before merging one of these.
   - package-ecosystem: github-actions
+    assignees:
+      - DrJesseGlass
     directory: /
     schedule:
       interval: monthly
